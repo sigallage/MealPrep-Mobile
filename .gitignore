@@ -1,0 +1,13 @@
+.gradle/
+MealPrep/.gradle/
+MealPrep/**/build/
+MealPrep/local.properties
+MealPrep/*.iml
+MealPrep/.idea/caches/
+MealPrep/.idea/modules.xml
+MealPrep/.idea/workspace.xml
+MealPrep/.idea/libraries/
+MealPrep/.idea/shelf/
+*.apk
+*.aab
+*.hprof
